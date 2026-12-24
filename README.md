@@ -24,6 +24,15 @@ A floating focus panel for macOS: one Task, its notes, and a Timer or Stopwatch.
 brew install --cask smmadhu/tap/focuspad
 ```
 
+### SimpleShot
+
+Fast, private screenshots and screen recordings: annotate, blur, copy text (OCR), record video
+or GIFs, and scrolling screenshots. [Project page](https://github.com/smmadhu/simpleshot)
+
+```sh
+brew install --cask smmadhu/tap/simpleshot
+```
+
 ## Update and uninstall
 
 - Update: `brew upgrade --cask <app>`
