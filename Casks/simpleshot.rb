@@ -1,6 +1,6 @@
 cask "simpleshot" do
-  version "1.0"
-  sha256 "067e124fa5398b505834339264423dc6721e7a6d4ef35d7f75a1048b42b28c89"
+  version "1.0.1"
+  sha256 "c7e9374234dd4f4f3440bb2cddc84ceba2a30bb913abdfaf13c78d51b319f8b4"
 
   url "https://github.com/smmadhu/simpleshot/releases/download/v#{version}/SimpleShot-#{version}.dmg"
   name "SimpleShot"
